@@ -28,11 +28,17 @@ case \${1:-} in
     printf '%s\n' org.cinnamon org.cinnamon.desktop.interface \\
       org.cinnamon.desktop.wm.preferences org.cinnamon.muffin \\
       org.cinnamon.desktop.keybindings org.nemo.preferences org.nemo.desktop
+    if [[ \${GSETTINGS_PAD_OUTPUT:-} == 1 ]]; then
+      for ((i = 0; i < 20000; i++)); do printf 'test.schema.%s\n' "\${i}"; done
+    fi
     ;;
   list-keys)
     printf '%s\n' gtk-theme color-scheme font-name titlebar-font button-layout \\
       panels-enabled panels-height edge-tiling alttab-switcher-style overlay-key \\
       default-folder-viewer computer-icon-visible clock-show-date
+    if [[ \${GSETTINGS_PAD_OUTPUT:-} == 1 ]]; then
+      for ((i = 0; i < 20000; i++)); do printf 'test-key-%s\n' "\${i}"; done
+    fi
     ;;
   get)
     key="\$2.\$3"
@@ -65,8 +71,9 @@ if "${SCRIPT}" --panel left -y --no-icons >/dev/null 2>&1; then
   fail "An invalid panel position was accepted."
 fi
 
-# Dry run changes nothing.
-"${SCRIPT}" --dry-run --no-icons > /dev/null
+# Dry run changes nothing. Pad the fake backend's output to verify that early
+# schema/key matches do not become false negatives under `set -o pipefail`.
+GSETTINGS_PAD_OUTPUT=1 "${SCRIPT}" --dry-run --no-icons > /dev/null
 if [[ -n $(ls -A "${WORK_DIR}/db") ]]; then
   fail "A dry run wrote settings."
 fi

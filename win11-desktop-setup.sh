@@ -80,11 +80,15 @@ need_gsettings() {
 }
 
 schema_exists() {
-  gsettings list-schemas 2>/dev/null | grep -Fxq "$1"
+  # Do not use grep -q here. With pipefail enabled, grep may close the pipe
+  # after an early match and make gsettings exit on SIGPIPE, turning a match
+  # into a false negative on systems with a long schema list.
+  gsettings list-schemas 2>/dev/null | grep -Fx "$1" >/dev/null
 }
 
 key_exists() {
-  gsettings list-keys "$1" 2>/dev/null | grep -Fxq "$2"
+  # Consume all output for the same pipefail/SIGPIPE reason as schema_exists.
+  gsettings list-keys "$1" 2>/dev/null | grep -Fx "$2" >/dev/null
 }
 
 theme_installed() {
@@ -247,9 +251,9 @@ apply_appearance() {
   fi
 
   if [[ -z ${font_name} ]]; then
-    if fc-list 2>/dev/null | grep -qi "segoe ui"; then
+    if fc-list 2>/dev/null | grep -i "segoe ui" >/dev/null; then
       font_name="Segoe UI 10"
-    elif fc-list 2>/dev/null | grep -qi "selawik"; then
+    elif fc-list 2>/dev/null | grep -i "selawik" >/dev/null; then
       font_name="Selawik 10"
     else
       font_name="Ubuntu 10"
