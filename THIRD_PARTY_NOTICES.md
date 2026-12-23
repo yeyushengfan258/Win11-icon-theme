@@ -90,3 +90,19 @@ System Icons glyphs (MIT) on rounded Windows 11 gradient tiles.
 | `cs-input-method (Input Method / 输入法)` | `src/preferences/32/preferences-desktop-keyboard.svg` | `Keyboard/SVG/ic_fluent_keyboard_24_regular.svg` | `#107C10` → `#6CCB5F` |
 | `cs-sound (Sound / 声音)` | `src/preferences/32/preferences-sound.svg` | `Speaker 2/SVG/ic_fluent_speaker_2_48_regular.svg` | `#0078D4` → `#4CC2FF` |
 | `cs-display (Display / 显示)` | `src/preferences/32/preferences-desktop-display.svg` | `Desktop/SVG/ic_fluent_desktop_48_regular.svg` | `#0067C0` → `#4CC2FF` |
+
+## Start menu application icons (batch 3)
+
+The application icons below were replaced with white Fluent UI System Icons
+glyphs (MIT) on rounded Windows 11 gradient tiles.
+
+| Visible app / alias | Theme icon | Upstream asset | Tile gradient |
+|---|---|---|---|
+| `mintlocale-im (Input method)` | `src/apps/scalable/preferences-desktop-keyboard-shortcuts.svg` | `Translate/SVG/ic_fluent_translate_48_regular.svg` | `#5C2D91` → `#A78BFA` |
+| `kbd-layout-viewer5 (input-keyboard)` | `src/devices/scalable/input-keyboard.svg` | `Keyboard Layout Split/SVG/ic_fluent_keyboard_layout_split_24_regular.svg` | `#107C10` → `#6CCB5F` |
+| `kbd-layout-viewer5 (apps alias)` | `src/apps/scalable/preferences-desktop-keyboard.svg` | `Keyboard Layout Split/SVG/ic_fluent_keyboard_layout_split_24_regular.svg` | `#107C10` → `#6CCB5F` |
+| `cinnamon-settings default (preferences/32)` | `src/preferences/32/application-default-icon.svg` | `Apps List/SVG/ic_fluent_apps_list_24_regular.svg` | `#0078D4` → `#4CC2FF` |
+| `cinnamon-settings default (apps/scalable)` | `src/apps/scalable/application-default-icon.svg` | `Apps List/SVG/ic_fluent_apps_list_24_regular.svg` | `#0078D4` → `#4CC2FF` |
+| `bulky (File Renamer)` | `src/apps/scalable/bulky.svg` | `Rename/SVG/ic_fluent_rename_24_regular.svg` | `#E8710A` → `#FFB900` |
+| `cinnamon-settings nightlight (Night Light)` | `src/preferences/32/cs-nightlight.svg` | `Weather Moon/SVG/ic_fluent_weather_moon_48_regular.svg` | `#5C2D91` → `#A78BFA` |
+| `gnome-font-viewer %u (Fonts)` | `src/apps/scalable/fonts.svg` | `Text Font/SVG/ic_fluent_text_font_24_regular.svg` | `#0078D4` → `#4CC2FF` |
