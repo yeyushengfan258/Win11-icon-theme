@@ -63,3 +63,15 @@ Fluent UI System Icons (MIT), recolored with the Windows 11 blue gradient
 | `actions/symbolic/document-print-symbolic.svg` | `Document Print/ic_fluent_document_print_48_regular.svg` | regular | mono |
 | `actions/symbolic/document-print-preview-symbolic.svg` | `Document Border Print/ic_fluent_document_border_print_32_regular.svg` | regular | mono |
 | `apps/symbolic/org.gnome.Settings-printers-symbolic.svg` | `Print/ic_fluent_print_48_regular.svg` | regular | mono |
+
+## Cinnamon appearance / desktop settings icons
+
+The four highlighted System Settings icons were replaced with white Fluent UI
+System Icons glyphs (MIT) on rounded Windows 11 gradient tiles.
+
+| Visible setting / alias | Theme icon | Upstream asset | Tile gradient |
+|---|---|---|---|
+| `cs-desktop-effects (Effects / 特效)` | `src/preferences/32/preferences-desktop-effects.svg` | `Wand/SVG/ic_fluent_wand_48_regular.svg` | `#5C2D91` → `#A78BFA` |
+| `cs-fonts (Font Selection / 选择字体)` | `src/preferences/32/preferences-desktop-font.svg` | `Text Font/SVG/ic_fluent_text_font_24_regular.svg` | `#0078D4` → `#4CC2FF` |
+| `cs-themes (Themes / 主题)` | `src/preferences/32/preferences-desktop-plasma-theme.svg` | `Dark Theme/SVG/ic_fluent_dark_theme_24_regular.svg` | `#E8710A` → `#FFB900` |
+| `cs-desktop (Desktop / 桌面)` | `src/preferences/32/desktop.svg` | `Desktop/SVG/ic_fluent_desktop_48_regular.svg` | `#0067C0` → `#4CC2FF` |
