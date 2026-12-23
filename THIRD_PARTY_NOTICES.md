@@ -75,3 +75,18 @@ System Icons glyphs (MIT) on rounded Windows 11 gradient tiles.
 | `cs-fonts (Font Selection / 选择字体)` | `src/preferences/32/preferences-desktop-font.svg` | `Text Font/SVG/ic_fluent_text_font_24_regular.svg` | `#0078D4` → `#4CC2FF` |
 | `cs-themes (Themes / 主题)` | `src/preferences/32/preferences-desktop-plasma-theme.svg` | `Dark Theme/SVG/ic_fluent_dark_theme_24_regular.svg` | `#E8710A` → `#FFB900` |
 | `cs-desktop (Desktop / 桌面)` | `src/preferences/32/desktop.svg` | `Desktop/SVG/ic_fluent_desktop_48_regular.svg` | `#0067C0` → `#4CC2FF` |
+
+## Cinnamon preferences settings icons (batch 2)
+
+The highlighted System Settings icons below were replaced with white Fluent UI
+System Icons glyphs (MIT) on rounded Windows 11 gradient tiles.
+
+| Visible setting / alias | Theme icon | Upstream asset | Tile gradient |
+|---|---|---|---|
+| `cs-general (General / 常规)` | `src/preferences/32/preferences.svg` | `Settings/SVG/ic_fluent_settings_48_regular.svg` | `#0078D4` → `#4CC2FF` |
+| `cs-windows (Windows / 窗口)` | `src/preferences/32/preferences-system-windows.svg` | `Window/SVG/ic_fluent_window_48_regular.svg` | `#0067C0` → `#4CC2FF` |
+| `cs-startup-programs (Startup / 开机启动程序)` | `src/preferences/32/cs-startup-programs.svg` | `Rocket/SVG/ic_fluent_rocket_48_regular.svg` | `#E8710A` → `#FFB900` |
+| `cs-panel (Panel / 面板)` | `src/preferences/32/cs-panel.svg` | `Dock Row/SVG/ic_fluent_dock_row_24_regular.svg` | `#5C2D91` → `#A78BFA` |
+| `cs-input-method (Input Method / 输入法)` | `src/preferences/32/preferences-desktop-keyboard.svg` | `Keyboard/SVG/ic_fluent_keyboard_24_regular.svg` | `#107C10` → `#6CCB5F` |
+| `cs-sound (Sound / 声音)` | `src/preferences/32/preferences-sound.svg` | `Speaker 2/SVG/ic_fluent_speaker_2_48_regular.svg` | `#0078D4` → `#4CC2FF` |
+| `cs-display (Display / 显示)` | `src/preferences/32/preferences-desktop-display.svg` | `Desktop/SVG/ic_fluent_desktop_48_regular.svg` | `#0067C0` → `#4CC2FF` |
