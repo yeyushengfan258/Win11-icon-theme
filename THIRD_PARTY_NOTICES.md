@@ -27,3 +27,39 @@ Microsoft Corporation.
 | `org.xfce.notes.svg` | `Notebook/SVG/ic_fluent_notebook_32_color.svg` | color |
 | `sticky.svg` | `Note/SVG/ic_fluent_note_48_filled.svg` | filled |
 | `xfce-sensors.svg` | `Temperature/SVG/ic_fluent_temperature_48_filled.svg` | filled |
+
+## Printer icons
+
+The printer / print-action icons below were also replaced with assets from
+Fluent UI System Icons (MIT), recolored with the Windows 11 blue gradient
+(or monochrome `#363636` for symbolic variants). Printers with status badges
+(`printer-error-symbolic`, `printer-warning-symbolic`) were left unchanged.
+
+| Theme icon | Upstream asset | Style | Fill |
+|---|---|---|---|
+| `devices/scalable/printer.svg` | `Print/ic_fluent_print_48_filled.svg` | filled | grad |
+| `devices/16/printer.svg` | `Print/ic_fluent_print_48_filled.svg` | filled | grad |
+| `devices/22/printer.svg` | `Print/ic_fluent_print_48_filled.svg` | filled | grad |
+| `devices/32/printer.svg` | `Print/ic_fluent_print_48_filled.svg` | filled | grad |
+| `apps/scalable/printer.svg` | `Print/ic_fluent_print_48_filled.svg` | filled | grad |
+| `devices/scalable/gnome-dev-printer-new.svg` | `Print/ic_fluent_print_48_filled.svg` | filled | grad |
+| `devices/16/gnome-dev-printer-new.svg` | `Print/ic_fluent_print_48_filled.svg` | filled | grad |
+| `preferences/32/preferences-devices-printer.svg` | `Print/ic_fluent_print_48_filled.svg` | filled | grad |
+| `devices/16/printer-network.svg` | `Print Add/ic_fluent_print_add_24_filled.svg` | filled | grad |
+| `actions/16/document-print.svg` | `Document Print/ic_fluent_document_print_48_filled.svg` | filled | grad |
+| `actions/22/document-print.svg` | `Document Print/ic_fluent_document_print_48_filled.svg` | filled | grad |
+| `actions/24/document-print.svg` | `Document Print/ic_fluent_document_print_48_filled.svg` | filled | grad |
+| `actions/32/document-print.svg` | `Document Print/ic_fluent_document_print_48_filled.svg` | filled | grad |
+| `actions/16/document-print-direct.svg` | `Document Print/ic_fluent_document_print_48_filled.svg` | filled | grad |
+| `actions/22/document-print-direct.svg` | `Document Print/ic_fluent_document_print_48_filled.svg` | filled | grad |
+| `actions/24/document-print-direct.svg` | `Document Print/ic_fluent_document_print_48_filled.svg` | filled | grad |
+| `actions/32/document-print-direct.svg` | `Document Print/ic_fluent_document_print_48_filled.svg` | filled | grad |
+| `apps/scalable/document-print-preview.svg` | `Document Border Print/ic_fluent_document_border_print_32_regular.svg` | regular | grad |
+| `apps/scalable/org.gtk.PrintEditor4.svg` | `Document Border Print/ic_fluent_document_border_print_32_regular.svg` | regular | grad |
+| `devices/symbolic/printer-symbolic.svg` | `Print/ic_fluent_print_48_regular.svg` | regular | mono |
+| `status/22/printer-printing-symbolic.svg` | `Print/ic_fluent_print_48_regular.svg` | regular | mono |
+| `status/24/printer-printing-symbolic.svg` | `Print/ic_fluent_print_48_regular.svg` | regular | mono |
+| `status/symbolic/printer-printing-symbolic.svg` | `Print/ic_fluent_print_48_regular.svg` | regular | mono |
+| `actions/symbolic/document-print-symbolic.svg` | `Document Print/ic_fluent_document_print_48_regular.svg` | regular | mono |
+| `actions/symbolic/document-print-preview-symbolic.svg` | `Document Border Print/ic_fluent_document_border_print_32_regular.svg` | regular | mono |
+| `apps/symbolic/org.gnome.Settings-printers-symbolic.svg` | `Print/ic_fluent_print_48_regular.svg` | regular | mono |
