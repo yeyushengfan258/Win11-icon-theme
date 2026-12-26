@@ -1,5 +1,0 @@
-# 仅保留脚本与图标映射清单；忽略从 Windows 系统提取的原始 ICO 资产与中间产物
-*
-!.gitignore
-!*.py
-!win10-icon-manifest.json
